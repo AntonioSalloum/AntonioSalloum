@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=I+build+RAG+systems+from+scratch;Attention+in+raw+PyTorch%2C+no+shortcuts;From+trained+model+to+running+API" alt="I build RAG systems from scratch. Attention in raw PyTorch, no shortcuts. From trained model to running API." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/antonio-salloum-34b818359)
+[![LinkedIn, 1.5K+ followers](https://img.shields.io/badge/LinkedIn-1.5K%2B_followers-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/antonio-salloum-34b818359)
 [![Repositories](https://img.shields.io/badge/All_Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AntonioSalloum?tab=repositories)
 
 </div>
@@ -124,7 +124,7 @@ Classifies chest X-rays as pneumonia or normal. A learning project, not a medica
 
 <div align="center">
 
-**Also built:** [Face Detection with YOLOv5](https://github.com/AntonioSalloum/YOLOv5-Face-Detection) • [Postgres Vector Search](https://github.com/AntonioSalloum/PostgreSQL-into-vectorDB) • [Data Augmentation API](https://github.com/AntonioSalloum/Data-Augmentation-API) • [CIFAR-10 CNN](https://github.com/AntonioSalloum/Cifar10-CNN-Classifier) • [House Price Predictor](https://github.com/AntonioSalloum/House-Price-Predictor)
+**Also built:** [Face Detection with YOLOv5](https://github.com/AntonioSalloum/Final-Task) • [Postgres Vector Search](https://github.com/AntonioSalloum/PostgreSQL-into-vectorDB) • [Data Augmentation API](https://github.com/AntonioSalloum/Data-Augmentation-API) • [CIFAR-10 CNN](https://github.com/AntonioSalloum/Cifar10-CNN-Classifier) • [House Price Predictor](https://github.com/AntonioSalloum/House-Price-Predictor)
 
 </div>
 
@@ -166,12 +166,22 @@ Classifies chest X-rays as pneumonia or normal. A learning project, not a medica
 
 ## 🎓 Education & Certifications
 
-| | Credential | Issuer |
-|:---:|:---|:---|
-| 🎓 | **B.S. Computer Science**, Class of 2027 | American University of Science and Technology (AUST) |
-| 📜 | **Google AI Professional Certificate** | Google |
-| 📜 | **Google AI Essentials** | Google |
-| 🌐 | **CCNA 1 & CCNA 2** | Cisco Networking Academy |
+**B.S. Computer Science**, American University of Science and Technology (AUST), 2024 to June 2027<br/>
+**GPA: 3.71 / 4.0** • Dean's Honors List
+
+| | Certificate | Issuer | Issued |
+|:---:|:---|:---|:---|
+| 🏅 | **[Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/YN571HAQ08WB)** | DeepLearning.AI | Oct 2026 |
+| 🔎 | **[Retrieval Augmented Generation (RAG)](https://coursera.org/share/fbe5a46638e40ca35989c3f426335274)** | DeepLearning.AI | Oct 2026 |
+| 📜 | **[Sequence Models](https://www.coursera.org/account/accomplishments/records/OF74D0L8QYNH)** | DeepLearning.AI | Oct 2026 |
+| 📜 | **[Convolutional Neural Networks](https://www.coursera.org/account/accomplishments/records/Y34LA18VHN6U)** | DeepLearning.AI | Sep 2026 |
+| 📜 | **[Structuring Machine Learning Projects](https://www.coursera.org/account/accomplishments/records/T08TQ5JTCOK3)** | DeepLearning.AI | Sep 2026 |
+| 📜 | **[Improving Deep Neural Networks](https://www.coursera.org/account/accomplishments/records/5HY2RCONXM4K)** | DeepLearning.AI | Sep 2026 |
+| 📜 | **[Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/records/BE0Y82SD48J8)** | DeepLearning.AI | Sep 2026 |
+| 📜 | **[Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/0L0TGPF9TPKP)** | Google | Jul 2026 |
+| 📜 | **[Google AI Essentials](https://www.coursera.org/account/accomplishments/specialization/HW0ZJ0WO1VQY)** | Google | Jul 2026 |
+| 🌐 | **CCNA: Switching, Routing, and Wireless Essentials** | Cisco Networking Academy | Jun 2026 |
+| 🌐 | **CCNA: Introduction to Networks** | Cisco Networking Academy | Jun 2026 |
 
 ---
 
